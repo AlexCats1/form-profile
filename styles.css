@@ -1,0 +1,99 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.main_bg {
+    background: #181818;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    position: fixed;
+    z-index: -1;
+}
+
+body {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: auto;
+}
+
+.form_flex {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    padding: 20px;
+    gap: 10px;
+
+    height: 60%;
+    width: 50%;
+
+    border: 3px solid #FFF;
+    border-radius: 10px;
+
+    & form{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+
+        gap: 40px;
+
+        justify-content: center;
+        align-items: left;
+    }
+}
+
+.input_div{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    font-size: 20px;
+    width: 40%;
+    & input{
+        outline: none:
+
+        height: 100%;
+        width: 100%;
+
+        border: 3px solid #FFF; /* if the border for the element changes, then the outline does it too, in this case the border is rounded with border radius, so the outline will follow this too.*/
+        border-radius: 10px;
+    }
+    /*with the input[type="text"] and etc we can change the font size for the input text itself, the text the user can type in the input boxes.*/
+    & input[type="text"], input[type="email"], input[type="password"]{
+        font-size: 15px;
+    }
+
+    & input:focus{
+        outline: 2px solid #2c41ff;
+    }
+}
+
+.submit_div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40%;
+    & input{
+        background: #2c41ff;
+        color: white;
+
+        font-size: 18px;
+        height: auto;
+        width: 90%;
+        border: none;
+        border-radius: 10px;
+        transition: 0.2s;
+    }
+
+    & input:hover{
+        opacity: 0.7;
+    }
+
+}
